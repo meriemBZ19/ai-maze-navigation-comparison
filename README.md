@@ -143,6 +143,8 @@ Through this project, I explored:
 
 **Meriem Boudebza**
 
+BSc Computer Science (AI), SEGi University / University of Hertfordshire
+
 Bachelor of Computer Science – Artificial Intelligence
 
 ## Academic Project
